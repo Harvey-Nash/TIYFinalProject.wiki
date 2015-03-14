@@ -1,0 +1,12 @@
+* Saturday, March 14, 2015
+
+|Task|Desc|Estimate|Time|
+|-----------------------|
+|research user auth|should we use OAuth or Devise, and how will it integrate with Angular?|1.0|0.5|
+|implement user auth|user can register and login|2.0||
+|view user sessions|user can see all of their sessions|1.5||
+|user can create session|user can create a new session and initiate video|2.0||
+|another user can join session|another user can join an existing session|1.0||
+
+** Notes
+- we can use OAuth and Devise. I found great write-ups for integrating both with Angular. I will implement with Devise first and add OAuth (google? facebook? github?) in a later sprint.
